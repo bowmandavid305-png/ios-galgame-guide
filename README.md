@@ -4,7 +4,8 @@
 
 - 在线实时检索页：https://iosgalgame.com/
 - 免下载即开即玩平台（内置虚拟手柄）：https://nyaplay.com/ios
-- 免费在线游戏与无广告漫画索引：https://onlinegalgame.com/
+- 安卓免 JoiPlay 无密码直装 APK 专区（30 款满速直下）：https://nyaplay.com/apk
+- 免费在线游戏与 200 部无广告直看漫画索引：https://onlinegalgame.com/
 - RPG Maker 在线存档修改器：https://rpgsaveedit.com/
 
 ## 为什么做这个兼容表？
